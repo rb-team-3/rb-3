@@ -1,0 +1,9 @@
+*.log
+.env
+/.fleet
+/.idea
+/.nova
+/.vscode
+/auth.json
+/node_modules
+/vendor
